@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="6" fill="#0d1117"/>
+  <rect x="4" y="4" width="24" height="24" rx="4" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+  <path d="M9 11c0-.6.4-1 1-1h12c.6 0 1 .4 1 1v8c0 .6-.4 1-1 1H11c-.6 0-1-.4-1-1z" fill="#58a6ff"/>
+  <text x="16" y="21" font-family="Inter, sans-serif" font-size="9" fill="#0d1117" font-weight="700" text-anchor="middle">LV</text>
+</svg>

@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
-
 /* Reset */
 * {
     margin: 0;
@@ -271,7 +269,8 @@ nav a.active::after {
     transform: translateY(-3px);
 }
 .skills-list li:hover::before { width: 100%; }
-.skill-icon { font-size: 18px; }
+.skill-icon { font-size: 18px; speak: none; }
+.contact-icon { speak: none; }
 
 /* Projects */
 #projects { background: linear-gradient(135deg, #0d1117 0%, #161b22 100%); }
@@ -328,6 +327,7 @@ nav a.active::after {
 .contact-btn:hover { background:linear-gradient(135deg,#79c0ff,#a8d8ff); box-shadow:0 6px 20px rgba(88,166,255,0.4); transform:translateY(-2px); }
 
 /* Formulaire */
+.form-section h2 { margin-top: 60px; }
 .form-section { max-width:600px; margin:60px auto 0; padding:40px 30px; background:linear-gradient(135deg,#161b22 0%,#0d1117 100%); border-radius:12px; border:2px solid #21262d; animation:slideInUp 1s ease-out; }
 .contact-form { display:flex; flex-direction:column; gap:20px; margin-top:30px; }
 .form-group { display:flex; flex-direction:column; gap:8px; }
@@ -339,22 +339,7 @@ nav a.active::after {
 .form-group input:focus, .form-group textarea:focus { outline:none; border-color:#58a6ff; box-shadow:0 0 10px rgba(88,166,255,0.2);
 }
 .form-group textarea { resize: vertical; min-height:120px; }
-.submit-btn {
-    background: linear-gradient(135deg, #58a6ff, #79c0ff);
-    color: #0d1117;
-    padding: 14px 40px;
-    border-radius: 8px;
-    font-weight: 700;
-    font-size: 16px;
-    transition: all 0.3s ease;
-    border: none;
-    cursor: pointer;
-}
-.submit-btn:hover {
-    background: linear-gradient(135deg, #79c0ff, #a8d8ff);
-    box-shadow: 0 6px 20px rgba(88,166,255,0.3);
-    transform: translateY(-3px);
-}button[type="submit"] { background:linear-gradient(135deg,#58a6ff,#79c0ff); color:#0d1117; padding:14px 25px; border:none; border-radius:8px; cursor:pointer; font-weight:700; transition:all 0.3s ease; }
+button[type="submit"] { background:linear-gradient(135deg,#58a6ff,#79c0ff); color:#0d1117; padding:14px 25px; border:none; border-radius:8px; cursor:pointer; font-weight:700; transition:all 0.3s ease; }
 button[type="submit"]:hover { background:linear-gradient(135deg,#79c0ff,#a8d8ff); box-shadow:0 10px 30px rgba(88,166,255,0.2); transform:translateY(-3px); }
 /* Footer */
 footer {

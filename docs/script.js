@@ -21,9 +21,19 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Toggle menu hamburger
     if (hamburger) {
-        hamburger.addEventListener('click', function() {
+        const toggleMenu = function() {
             hamburger.classList.toggle('active');
             navUl.classList.toggle('active');
+            const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+            hamburger.setAttribute('aria-expanded', !expanded);
+        };
+
+        hamburger.addEventListener('click', toggleMenu);
+        hamburger.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleMenu();
+            }
         });
     }
 
