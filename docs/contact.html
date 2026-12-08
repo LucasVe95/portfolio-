@@ -3,9 +3,9 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Contact | Lucas Veysset</title>
+    <title>Devis et contact | Lucas Veysset</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Me contacter - Lucas Veysset, développeur web.">
+    <meta name="description" content="Demandez un devis gratuit pour la création ou la maintenance de votre site web.">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <meta name="theme-color" content="#0d1117">
     <!-- Open Graph -->
@@ -28,11 +28,12 @@
     <!-- Navigation -->
     <header>
         <nav>
-            <h1>Lucas Veysset</h1>
+            <h1><a href="index.html" class="nav-brand">Lucas Veysset</a></h1>
             <ul>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="projets.html">Réalisations</a></li>
                 <li><a href="index.html#about">À propos</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Devis gratuit</a></li>
             </ul>
             <div class="hamburger" role="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false"
                 tabindex="0">
@@ -45,9 +46,8 @@
 
     <!-- Contact -->
     <section id="contact" aria-label="Me contacter">
-        <h2>Prenons contact</h2>
-        <p class="intro-text">N'hésitez pas à me contacter pour discuter d'opportunités, de collaborations ou simplement
-            pour échanger sur le développement web.</p>
+        <h2>Parlons de votre projet</h2>
+        <p class="intro-text">Création d'un site, maintenance d'un site existant ou simple question : décrivez-moi votre besoin, je vous réponds rapidement avec une proposition et un devis gratuit.</p>
 
         <div class="contact-container">
             <div class="contact-card">
@@ -75,7 +75,7 @@
 
         <!-- Formulaire de Contact -->
         <div class="form-section">
-            <h2>Ou envoie-moi un message</h2>
+            <h2>Demander un devis</h2>
             <form id="contactForm" class="contact-form" action="https://formspree.io/f/mreanwvn" method="POST">
                 <div class="form-group">
                     <label for="name" aria-label="Votre nom">Nom *</label>
@@ -90,19 +90,23 @@
                 </div>
 
                 <div class="form-group">
-                    <label for="subject" aria-label="Sujet du message">Sujet *</label>
-                    <input type="text" id="subject" name="subject" required placeholder="Sujet de votre message"
-                        aria-required="true">
+                    <label for="subject">Type de demande *</label>
+                    <select id="subject" name="subject" required aria-required="true">
+                        <option value="">Choisissez une option</option>
+                        <option>Création d'un site web</option>
+                        <option>Refonte d'un site existant</option>
+                        <option>Maintenance d'un site</option>
+                        <option>Autre question</option>
+                    </select>
                 </div>
 
                 <div class="form-group">
                     <label for="message" aria-label="Votre message">Message *</label>
-                    <textarea id="message" name="message" rows="6" required placeholder="Écrivez votre message ici..."
+                    <textarea id="message" name="message" rows="6" required placeholder="Présentez votre activité, ce que vous attendez du site, et vos délais si vous en avez."
                         aria-required="true"></textarea>
                 </div>
 
-                <button type="submit" class="btn btn-primary" aria-label="Envoyer le formulaire">Envoyer le
-                    message</button>
+                <button type="submit" class="btn btn-primary" aria-label="Envoyer la demande de devis">Envoyer ma demande</button>
             </form>
         </div>
     </section>
@@ -118,7 +122,7 @@
                 <a href="mailto:lucasveysset1@gmail.com" title="Email" aria-label="Me contacter par email"><span
                         aria-hidden="true">📧</span></a>
             </div>
-            <p>&copy; 2026 Lucas Veysset - Développeur Web</p>
+            <p>&copy; 2026 Lucas Veysset - Développeur web indépendant</p>
         </div>
     </footer>
 

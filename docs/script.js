@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
         (currentPath.includes("index.html") ||
           currentPath === "/" ||
           currentPath.endsWith("/")) &&
-        href.includes("#about")
+        href.includes("#services")
       ) {
         link.classList.add("active");
       } else if (
